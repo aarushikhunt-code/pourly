@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pourly: Water Sort Puzzle</title>
+  <meta name="description" content="A quiet water sort puzzle for Android. 10,000 levels, a new puzzle every day, no ads, and it works offline.">
+  <link rel="icon" type="image/png" href="img/icon.png">
+  <link rel="canonical" href="https://aarushikhunt-code.github.io/pourly/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pourly: Water Sort Puzzle">
+  <meta property="og:description" content="A quiet water sort puzzle. 10,000 levels, no ads, offline.">
+  <meta property="og:url" content="https://aarushikhunt-code.github.io/pourly/">
+  <meta property="og:image" content="https://aarushikhunt-code.github.io/pourly/img/feature.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="wrap">
+    <a href="./">Pourly</a>
+    <div class="links">
+      <a href="#levels">Levels</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </nav>
+
+  <header class="wrap hero">
+    <div>
+      <h1>Pourly</h1>
+      <p class="lead">A water sort puzzle for people who like their games quiet. Pour until every tube holds a single color.</p>
+      <!-- When the game is live, replace the next line with:
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.pourly.watersortpuzzle">Get it on Google Play</a> -->
+      <p class="muted">Coming soon to Google Play</p>
+    </div>
+    <svg viewBox="0 0 400 420" role="img" aria-label="Three tubes partly filled with colored water" fill="none" stroke-linecap="round">
+      <defs><clipPath id="t"><path d="M8 0v370a42 42 0 0 0 84 0V0z"/></clipPath></defs>
+      <g style="stroke:var(--glass)" stroke-width="2.5">
+        <g transform="translate(0 0)">
+          <g clip-path="url(#t)">
+            <rect stroke="none" x="8" y="304" width="84" height="110" fill="#234a84"/>
+            <rect stroke="none" x="8" y="216" width="84" height="89" fill="#8cc4e2"/>
+          </g>
+          <path d="M2 2v368a48 48 0 0 0 96 0V2"/>
+        </g>
+        <g transform="translate(150 0)">
+          <g clip-path="url(#t)">
+            <rect stroke="none" x="8" y="304" width="84" height="110" fill="#7d1b42"/>
+            <rect stroke="none" x="8" y="216" width="84" height="89" fill="#c43d35"/>
+            <rect stroke="none" x="8" y="128" width="84" height="89" fill="#e8873c"/>
+          </g>
+          <path d="M2 2v368a48 48 0 0 0 96 0V2"/>
+        </g>
+        <g transform="translate(300 0)">
+          <g clip-path="url(#t)">
+            <rect stroke="none" x="8" y="304" width="84" height="110" fill="#167f80"/>
+          </g>
+          <path d="M2 2v368a48 48 0 0 0 96 0V2"/>
+        </g>
+      </g>
+    </svg>
+  </header>
+
+  <main>
+    <section class="wrap" id="levels">
+      <h2>10,000 levels in five collections</h2>
+      <ul class="rows">
+        <li><strong>Calm</strong><span class="muted">Few colors and plenty of room.</span></li>
+        <li><strong>Classic</strong><span class="muted">The full puzzle.</span></li>
+        <li><strong>Veiled</strong><span class="muted">Only the top layer is visible. Pour it away to see what is below.</span></li>
+        <li><strong>Narrow</strong><span class="muted">A single empty tube to work with.</span></li>
+        <li><strong>Master</strong><span class="muted">Up to twelve colors, with hidden layers.</span></li>
+        <li><strong>Daily</strong><span class="muted">One more puzzle every day, the same for everyone.</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap">
+      <h2>In the game</h2>
+      <div class="shots">
+        <figure><img src="img/pour.png" width="600" height="1300" alt="Light blue water pouring from a tilted tube into another tube"><figcaption>Water stays level as you pour</figcaption></figure>
+        <figure><img src="img/complete.png" width="600" height="1300" alt="A finished level with four capped tubes"><figcaption>Finished tubes are capped</figcaption></figure>
+        <figure><img src="img/veiled.png" width="600" height="1300" alt="A Veiled level where lower layers show question marks"><figcaption>Hidden layers in Veiled</figcaption></figure>
+        <figure><img src="img/master.png" width="600" height="1300" alt="A Master level with fourteen tubes on a dark background"><figcaption>Master, in the Graphite theme</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <h2>Nothing in the way</h2>
+      <ul class="rows">
+        <li><strong>No interruptions</strong><span class="muted">No ads, purchases, coins, lives or timers.</span></li>
+        <li><strong>Free help</strong><span class="muted">Unlimited undo, restart and hints, plus one extra tube per level.</span></li>
+        <li><strong>Always solvable</strong><span class="muted">Every level was solved by computer before it was included.</span></li>
+        <li><strong>Offline</strong><span class="muted">No account and no connection needed. Your place is saved on your device.</span></li>
+        <li><strong>Easier to tell apart</strong><span class="muted">Turn on letters if some colors look alike to you.</span></li>
+        <li><strong>Six themes</strong><div><span class="muted">White by default. Try them on this page.</span>
+          <div class="swatches" id="themes"></div></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script>
+    const themes = { White: ['#ffffff', '#1c1c1e'], Ivory: ['#f6f1e7', '#2a2520'], Mist: ['#e7ecf0', '#1d2830'],
+                     Sage: ['#dde4da', '#1f2a22'], Graphite: ['#26282b', '#f2f2f2'], Black: ['#000000', '#ededed'] };
+    const box = document.getElementById('themes');
+    for (const [name, [paper, ink]] of Object.entries(themes)) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.style.background = paper;
+      b.setAttribute('aria-label', name + ' theme');
+      b.setAttribute('aria-pressed', name === 'White');
+      b.onclick = () => {
+        document.documentElement.style.setProperty('--paper', paper);
+        document.documentElement.style.setProperty('--ink', ink);
+        for (const other of box.children) other.setAttribute('aria-pressed', other === b);
+      };
+      box.append(b);
+    }
+  </script>
+</body>
+</html>
